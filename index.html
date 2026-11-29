@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>مساج أومن | Massage Omen</title>
+<meta name="description" content="موقع مساج احترافي يقدم جلسات استرخاء وعلاجية">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero">
+  <nav class="navbar">
+    <div class="logo">مساج <span>أومن</span></div>
+    <ul class="nav-links">
+      <li><a href="#services">الخدمات</a></li>
+      <li><a href="#about">من أنا</a></li>
+      <li><a href="#reviews">آراء العملاء</a></li>
+      <li><a href="#contact">تواصل</a></li>
+    </ul>
+    <a href="#booking" class="btn-nav">احجز الآن</a>
+  </nav>
+  <div class="hero-content">
+    <h1>استرخِ... جسمك يستاهل</h1>
+    <p>جلسات مساج احترافية تجمع بين العلاج والاسترخاء العميق</p>
+    <a href="#booking" class="btn-primary">احجز جلستك الأولى</a>
+  </div>
+  <div class="hero-wave"></div>
+</header>
+
+<section id="services" class="services">
+  <h2 class="section-title">خدماتنا</h2>
+  <div class="cards">
+    <div class="card">
+      <div class="card-icon">🌿</div>
+      <h3>مساج سويدي</h3>
+      <p>تقنية كلاسيكية تخفف التوتر وتريح العضلات بضغط متوسط</p>
+      <span class="price">٢٥ ريال للجلسة</span>
+    </div>
+    <div class="card">
+      <div class="card-icon">🔥</div>
+      <h3>مساج بالحجر الساخن</h3>
+      <p>أحجار بركانية دافئة تذيب التصلب وتفتح الدورة الدموية</p>
+      <span class="price">٣٥ ريال للجلسة</span>
+    </div>
+    <div class="card">
+      <div class="card-icon">💆</div>
+      <h3>مساج عميق للأنسجة</h3>
+      <p>ضغط أقوى يستهدف العقد العضلية وآلام الظهر والرقبة</p>
+      <span class="price">٣٠ ريال للجلسة</span>
+    </div>
+    <div class="card">
+      <div class="card-icon">🌙</div>
+      <h3>مساج استرخائي بالزيوت</h3>
+      <p>جلسة هادئة بالكامل بزيوت طبيعية لتهدئة العقل والجسم</p>
+      <span class="price">٢٥ ريال للجلسة</span>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="about">
+  <div class="about-text">
+    <h2 class="section-title">من أنا</h2>
+    <p>مساج أومن، معالج مساج معتمد بخبرة تزيد عن خمس سنوات. أركز على الاستماع لجسمك قبل ما أبدأ، وأصمم كل جلسة حسب احتياجك الفعلي، سواء كنت تبي راحة ذهنية أو حل لمشكلة عضلية مزمنة.</p>
+    <ul class="about-list">
+      <li>✔ شهادات معتمدة في العلاج بالتدليك</li>
+      <li>✔ بيئة نظيفة وهادئة بالكامل</li>
+      <li>✔ مواعيد مرنة صباحية ومسائية</li>
+      <li>✔ زيارات منزلية متاحة</li>
+    </ul>
+  </div>
+  <div class="about-image">🧘</div>
+</section>
+
+<section id="reviews" class="reviews">
+  <h2 class="section-title">آراء العملاء</h2>
+  <div class="review-cards">
+    <div class="review">
+      <p>"أول مرة أحس إني فعلاً ارتحت من آلام الرقبة بعد سنوات."</p>
+      <span>— سارة م.</span>
+    </div>
+    <div class="review">
+      <p>"الاحترافية والنظافة شي ثاني. أنصح فيه بشدة."</p>
+      <span>— أحمد ك.</span>
+    </div>
+    <div class="review">
+      <p>"الجلسة الاسترخائية خلتني أنام أحلى نومة من شهور."</p>
+      <span>— نورة ع.</span>
+    </div>
+  </div>
+</section>
+
+<section id="booking" class="booking">
+  <h2 class="section-title">احجز موعدك</h2>
+  <form class="booking-form" onsubmit="event.preventDefault(); alert('تم استلام طلبك! بنتواصل معك للتأكيد.');">
+    <input type="text" placeholder="الاسم الكامل" required>
+    <input type="tel" placeholder="رقم الجوال" required>
+    <select required>
+      <option value="">اختر نوع الجلسة</option>
+      <option>مساج سويدي</option>
+      <option>مساج بالحجر الساخن</option>
+      <option>مساج عميق للأنسجة</option>
+      <option>مساج استرخائي بالزيوت</option>
+    </select>
+    <input type="date" required>
+    <button type="submit" class="btn-primary">أرسل الطلب</button>
+  </form>
+</section>
+
+<footer id="contact" class="footer">
+  <div class="footer-brand">مساج <span>أومن</span></div>
+  <p>📞 واتساب: +٩٦٨ ٠٠٠٠ ٠٠٠٠</p>
+  <p>📍 مسقط، سلطنة عمان</p>
+  <p class="copy">© ٢٠٢٦ مساج أومن. جميع الحقوق محفوظة.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
