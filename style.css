@@ -105,14 +105,68 @@ body {
 /* BOOKING */
 .booking { padding: 5rem 5%; text-align: center; }
 .booking-form {
-  max-width: 500px; margin: 0 auto; display: flex; flex-direction: column; gap: 1rem;
+  max-width: 560px; margin: 0 auto; display: flex; flex-direction: column; gap: 1.5rem;
 }
-.booking-form input, .booking-form select {
-  padding: .9rem 1.2rem; border-radius: var(--radius); border: 1px solid rgba(148,163,184,.3);
-  background: var(--bg2); color: var(--text); font-family: inherit; font-size: 1rem;
+.form-section {
+  background: var(--bg2);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+  border: 1px solid rgba(148,163,184,.15);
+  text-align: right;
 }
-.booking-form input:focus, .booking-form select:focus {
-  outline: none; border-color: var(--accent);
+.form-section-title {
+  font-size: 1.1rem;
+  color: var(--accent-light);
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+.form-section-title .optional {
+  font-size: 0.85rem;
+  color: var(--muted);
+  font-weight: 400;
+}
+.form-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.8rem;
+}
+.booking-form input,
+.booking-form select,
+.booking-form textarea {
+  width: 100%;
+  padding: .85rem 1.1rem;
+  border-radius: 12px;
+  border: 1px solid rgba(148,163,184,.3);
+  background: var(--bg);
+  color: var(--text);
+  font-family: inherit;
+  font-size: 0.95rem;
+  margin-bottom: 0.7rem;
+  resize: vertical;
+}
+.booking-form input:last-child,
+.booking-form select:last-child,
+.booking-form textarea:last-child {
+  margin-bottom: 0;
+}
+.booking-form input:focus,
+.booking-form select:focus,
+.booking-form textarea:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+.booking-form textarea {
+  min-height: 70px;
+}
+.privacy-note {
+  font-size: 0.85rem;
+  color: var(--muted);
+  background: rgba(20, 184, 166, 0.08);
+  border: 1px solid rgba(20, 184, 166, 0.2);
+  border-radius: 12px;
+  padding: 0.9rem 1.2rem;
+  text-align: right;
+  line-height: 1.6;
 }
 
 /* FOOTER */
@@ -128,4 +182,7 @@ body {
   .nav-links { display: none; }
   .hero h1 { font-size: 2rem; }
   .about { flex-direction: column; }
+  .form-row {
+    grid-template-columns: 1fr;
+  }
 }

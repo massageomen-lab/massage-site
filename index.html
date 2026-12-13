@@ -95,16 +95,49 @@
 <section id="booking" class="booking">
   <h2 class="section-title">احجز موعدك</h2>
   <form class="booking-form" onsubmit="event.preventDefault(); alert('تم استلام طلبك! بنتواصل معك للتأكيد.');">
-    <input type="text" placeholder="الاسم الكامل" required>
-    <input type="tel" placeholder="رقم الجوال" required>
-    <select required>
-      <option value="">اختر نوع الجلسة</option>
-      <option>مساج سويدي</option>
-      <option>مساج بالحجر الساخن</option>
-      <option>مساج عميق للأنسجة</option>
-      <option>مساج استرخائي بالزيوت</option>
-    </select>
-    <input type="date" required>
+    
+    <!-- البيانات الأساسية -->
+    <div class="form-section">
+      <h3 class="form-section-title">البيانات الأساسية</h3>
+      <input type="text" name="name" placeholder="الاسم الكامل" required>
+      <input type="tel" name="phone" placeholder="رقم الجوال" required>
+      <select name="service" required>
+        <option value="">اختر نوع الجلسة</option>
+        <option>مساج سويدي</option>
+        <option>مساج بالحجر الساخن</option>
+        <option>مساج عميق للأنسجة</option>
+        <option>مساج استرخائي بالزيوت</option>
+      </select>
+      <input type="date" name="date" required>
+    </div>
+
+    <!-- البيانات الجسدية -->
+    <div class="form-section">
+      <h3 class="form-section-title">بيانات جسدية <span class="optional">(اختيارية)</span></h3>
+      <div class="form-row">
+        <input type="number" name="age" placeholder="العمر" min="10" max="100">
+        <input type="number" name="height" placeholder="الطول (سم)" min="100" max="220">
+        <input type="number" name="weight" placeholder="الوزن (كجم)" min="30" max="200">
+      </div>
+    </div>
+
+    <!-- المعلومات الصحية -->
+    <div class="form-section">
+      <h3 class="form-section-title">معلومات صحية <span class="optional">(اختيارية)</span></h3>
+      <textarea name="pain" placeholder="هل تعاني حالياً من أي ألم أو شد عضلي؟ وأين؟" rows="2"></textarea>
+      <textarea name="allergies" placeholder="هل لديك حساسية من زيوت أو كريمات معينة؟" rows="2"></textarea>
+      <textarea name="injuries" placeholder="هل لديك كسور أو رضوض سابقة؟ وأين؟" rows="2"></textarea>
+      <textarea name="surgeries" placeholder="هل أجريت عمليات جراحية سابقة؟ وأين ومتى تقريباً؟" rows="2"></textarea>
+      <textarea name="chronic" placeholder="هل تعاني من أمراض مزمنة؟ (سكري، ضغط، قلب...)" rows="2"></textarea>
+      <textarea name="medications" placeholder="هل تتناول أدوية حالياً؟" rows="2"></textarea>
+      <textarea name="pregnancy" placeholder="هل أنتِ حامل؟ (للسيدات)" rows="1"></textarea>
+      <textarea name="notes" placeholder="أي ملاحظات أخرى تبي تذكرها" rows="2"></textarea>
+    </div>
+
+    <p class="privacy-note">
+      هذه المعلومات اختيارية وسرية تماماً. نطلبها فقط عشان نقدر نقدم لك خدمة آمنة ومناسبة لحالتك.
+    </p>
+
     <button type="submit" class="btn-primary">أرسل الطلب</button>
   </form>
 </section>
