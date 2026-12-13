@@ -125,6 +125,12 @@ body {
   color: var(--muted);
   font-weight: 400;
 }
+.health-intro {
+  font-size: 0.9rem;
+  color: var(--muted);
+  margin-bottom: 1rem;
+  line-height: 1.6;
+}
 .form-row {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
