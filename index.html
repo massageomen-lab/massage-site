@@ -92,57 +92,139 @@
   </div>
 </section>
 
+<!-- ==================== نموذج الحجز الجديد ==================== -->
 <section id="booking" class="booking">
   <h2 class="section-title">احجز موعدك</h2>
-  <form class="booking-form" onsubmit="event.preventDefault(); alert('تم استلام طلبك! بنتواصل معك للتأكيد.');">
-    
-    <!-- البيانات الأساسية -->
-    <div class="form-section">
-      <h3 class="form-section-title">البيانات الأساسية</h3>
-      <input type="text" name="name" placeholder="الاسم الكامل" required>
-      <input type="tel" name="phone" placeholder="رقم الجوال" required>
-      <select name="service" required>
-        <option value="">اختر نوع الجلسة</option>
-        <option>مساج سويدي</option>
-        <option>مساج بالحجر الساخن</option>
-        <option>مساج عميق للأنسجة</option>
-        <option>مساج استرخائي بالزيوت</option>
-      </select>
-      <input type="date" name="date" required>
-    </div>
+  <p class="booking-subtitle">خدمات التدليك الخاصة — مساج • حجامة</p>
 
-    <!-- البيانات الجسدية -->
+  <form id="bookingForm" class="booking-form">
+
+    <!-- بيانات الزبون -->
     <div class="form-section">
-      <h3 class="form-section-title">بيانات جسدية <span class="optional">(اختيارية)</span></h3>
-      <div class="form-row">
-        <input type="number" name="age" placeholder="العمر" min="10" max="100">
-        <input type="number" name="height" placeholder="الطول (سم)" min="100" max="220">
-        <input type="number" name="weight" placeholder="الوزن (كجم)" min="30" max="200">
+      <h3 class="form-section-title">
+        <span class="section-icon">👤</span> بيانات الزبون
+      </h3>
+      <div class="form-grid-2">
+        <div class="field">
+          <label>الاسم</label>
+          <input type="text" name="name" placeholder="الاسم الكامل" required>
+        </div>
+        <div class="field">
+          <label>العمر</label>
+          <input type="number" name="age" placeholder="العمر" min="10" max="100">
+        </div>
+        <div class="field">
+          <label>الطول (سم)</label>
+          <input type="number" name="height" placeholder="الطول" min="100" max="220">
+        </div>
+        <div class="field">
+          <label>الوزن (كجم)</label>
+          <input type="number" name="weight" placeholder="الوزن" min="30" max="200">
+        </div>
+        <div class="field full">
+          <label>رقم الهاتف <span class="optional">(اختياري)</span></label>
+          <input type="tel" name="phone" placeholder="رقم الجوال">
+        </div>
       </div>
     </div>
 
-    <!-- المعلومات الصحية -->
+    <!-- التاريخ المرضي -->
     <div class="form-section">
-      <h3 class="form-section-title">حالتك الصحية <span class="optional">(اختيارية)</span></h3>
-      <p class="health-intro">
-        هذي الخانات موجودة عشان نقدر نقدم لك أفضل جودة استرخاء وخدمة آمنة. 
-        ما عليك إلا تكتب لنا أي معلومة عن وضعك الصحي إن وجدت، مثل:
-      </p>
-      <textarea name="surgeries" placeholder="عمليات جراحية سابقة (مثل عمليات القلب أو أي عملية أخرى) وأين ومتى تقريباً" rows="2"></textarea>
-      <textarea name="fractures" placeholder="كسور أو رضوض سابقة وأين" rows="2"></textarea>
-      <textarea name="allergies" placeholder="حساسية تجاه نوع معين من الزيوت أو الكريمات أو أي مادة" rows="2"></textarea>
-      <textarea name="chronic" placeholder="أمراض مزمنة (سكري، ضغط، مشاكل قلب، وغيرها)" rows="2"></textarea>
-      <textarea name="pain" placeholder="ألم أو شد عضلي حالي وأين مكانه" rows="2"></textarea>
-      <textarea name="medications" placeholder="أدوية تتناولها حالياً" rows="2"></textarea>
-      <textarea name="pregnancy" placeholder="هل أنتِ حامل؟ (للسيدات)" rows="1"></textarea>
-      <textarea name="notes" placeholder="أي ملاحظات أخرى تبي تضيفها عن وضعك" rows="2"></textarea>
+      <h3 class="form-section-title">
+        <span class="section-icon">❤️</span> التاريخ المرضي
+      </h3>
+      <div class="checkbox-grid">
+        <label class="check-item"><input type="checkbox" name="medical" value="أمراض القلب"> أمراض القلب</label>
+        <label class="check-item"><input type="checkbox" name="medical" value="اضطرابات النزيف أو استخدام مميعات الدم"> اضطرابات النزيف أو استخدام مميعات الدم</label>
+        <label class="check-item"><input type="checkbox" name="medical" value="تركيب منظم ضربات القلب أو دعامة / مسمار بالقلب"> تركيب منظم ضربات القلب أو دعامة / مسمار بالقلب</label>
+        <label class="check-item"><input type="checkbox" name="medical" value="حساسية من الزيوت أو الكريمات"> حساسية من الزيوت أو الكريمات</label>
+        <label class="check-item"><input type="checkbox" name="medical" value="أمراض الكلى"> أمراض الكلى</label>
+        <label class="check-item"><input type="checkbox" name="medical" value="أمراض أو التهابات جلدية أو جروح"> أمراض أو التهابات جلدية أو جروح</label>
+        <label class="check-item"><input type="checkbox" name="medical" value="ارتفاع / انخفاض ضغط الدم"> ارتفاع / انخفاض ضغط الدم</label>
+        <label class="check-item"><input type="checkbox" name="medical" value="عمليات جراحية حديثة"> عمليات جراحية حديثة</label>
+        <label class="check-item"><input type="checkbox" name="medical" value="السكري"> السكري</label>
+        <label class="check-item"><input type="checkbox" name="medical" value="حمل (إن كان ينطبق)"> حمل (إن كان ينطبق)</label>
+        <label class="check-item"><input type="checkbox" name="medical" value="فقر الدم"> فقر الدم</label>
+        <label class="check-item"><input type="checkbox" name="medical" value="أدوية حالية"> أدوية حالية</label>
+      </div>
+      <div class="field" style="margin-top:1rem;">
+        <label>تفاصيل إضافية (يرجى التوضيح)</label>
+        <textarea name="medical_details" rows="2" placeholder="اكتب أي تفاصيل إضافية عن حالتك الصحية..."></textarea>
+      </div>
     </div>
 
-    <p class="privacy-note">
-      هذه المعلومات اختيارية وسرية تماماً. نطلبها فقط عشان نقدر نقدم لك خدمة آمنة ومناسبة لحالتك ونرفع جودة الاسترخاء.
-    </p>
+    <!-- الخدمة المطلوبة -->
+    <div class="form-section">
+      <h3 class="form-section-title">
+        <span class="section-icon">🪷</span> الخدمة المطلوبة
+      </h3>
+      <div class="service-options">
+        <label class="service-option">
+          <input type="radio" name="service" value="مساج" required>
+          <span>مساج</span>
+        </label>
+        <label class="service-option">
+          <input type="radio" name="service" value="حجامة">
+          <span>حجامة</span>
+        </label>
+        <label class="service-option">
+          <input type="radio" name="service" value="كلاهما">
+          <span>كلاهما</span>
+        </label>
+      </div>
+    </div>
 
-    <button type="submit" class="btn-primary">أرسل الطلب</button>
+    <!-- موعد الحجز -->
+    <div class="form-section">
+      <h3 class="form-section-title">
+        <span class="section-icon">📅</span> موعد الحجز
+      </h3>
+      <div class="field" style="margin-bottom:1rem;">
+        <label>تاريخ الجلسة</label>
+        <input type="date" name="date" required>
+      </div>
+      <div class="field">
+        <label>وقت الجلسة</label>
+        <div class="time-options">
+            <label class="time-option"><input type="radio" name="time" value="09:00 ص" required> 09:00</label>
+            <label class="time-option"><input type="radio" name="time" value="10:00 ص"> 10:00</label>
+            <label class="time-option"><input type="radio" name="time" value="11:00 ص"> 11:00</label>
+            <label class="time-option"><input type="radio" name="time" value="12:00 م"> 12:00</label>
+            <label class="time-option"><input type="radio" name="time" value="13:00 م"> 13:00</label>
+            <label class="time-option"><input type="radio" name="time" value="14:00 م"> 14:00</label>
+            <label class="time-option"><input type="radio" name="time" value="15:00 م"> 15:00</label>
+            <label class="time-option"><input type="radio" name="time" value="16:00 م"> 16:00</label>
+            <label class="time-option"><input type="radio" name="time" value="17:00 م"> 17:00</label>
+            <label class="time-option"><input type="radio" name="time" value="18:00 م"> 18:00</label>
+            <label class="time-option"><input type="radio" name="time" value="19:00 م"> 19:00</label>
+            <label class="time-option"><input type="radio" name="time" value="20:00 م"> 20:00</label>
+        </div>
+      </div>
+    </div>
+
+    <!-- ملاحظات إضافية -->
+    <div class="form-section">
+      <h3 class="form-section-title">
+        <span class="section-icon">✏️</span> ملاحظات إضافية
+      </h3>
+      <textarea name="notes" rows="3" placeholder="أي ملاحظات تبي تضيفها..."></textarea>
+    </div>
+
+    <!-- إقرار -->
+    <div class="form-section consent-box">
+      <p class="consent-text">
+        أؤكد أن المعلومات التي قدمتها صحيحة، وأبلغ المختص بأي تغيير في حالتي الصحية، وأفهم أن الخدمة قد تؤجل عند وجود مانع صحي.
+      </p>
+      <div class="consent-checks">
+        <label class="check-item"><input type="checkbox" name="consent_massage" value="نعم"> الموافقة على المساج</label>
+        <label class="check-item"><input type="checkbox" name="consent_cupping" value="نعم"> الموافقة على الحجامة</label>
+      </div>
+    </div>
+
+    <div class="form-actions">
+      <button type="submit" class="btn-primary btn-submit">أرسل الطلب عبر واتساب</button>
+      <button type="button" class="btn-skip" id="skipBtn">تخطي وإرسال واتساب مباشرة</button>
+    </div>
   </form>
 </section>
 
